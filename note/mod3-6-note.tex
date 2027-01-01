@@ -394,7 +394,7 @@ to solve on the re-check, \NHardCake{} s in \lean{cake\_lpr} and \NHardDirect{} 
 \section{How to reproduce the result}\label{sec:reproduce}
 
 The Lean sources, scripts, ledgers and run records are in the repository
-\url{https://github.com/wevial/mod3-6-circuit-size}. Run \lean{reproduce.sh fetch} for the pinned downloads.
+\url{https://github.com/kokovial/mod3-6-circuit-size}. Run \lean{reproduce.sh fetch} for the pinned downloads.
 Then \lean{quick} builds the Lean library (Lean 4.33.1 with Mathlib), checking the theorem, circuit and
 every soundness proof; runs the Lean controls; and re-solves the 92 scans and a seeded sample of 134 leaves with
 both checkers (36 minutes on 4 CPUs in a test). Use \lean{full} to re-solve all \NAllCNFs{} CNFs.
